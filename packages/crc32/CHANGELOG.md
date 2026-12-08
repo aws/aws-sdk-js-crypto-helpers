@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v5.2.0...v6.0.0) (2026-12-08)
+
+
+### Bug Fixes
+
+* pin @aws-sdk/types & tslib to minor ([#809](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/809)) ([496bfd4](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/496bfd42bebe07027391103ee8367f9c0aa25993))
+* resolve circular dependency ([#840](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/840)) ([b35f124](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/b35f12400388e96892d29499d9b12d3f4ed837a5)), closes [#260](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/260)
+
+
+### Reverts
+
+* upgrade @smithy/util-utf8 to ^4.5.2 ([#898](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/898)) ([c31d27c](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/c31d27cac6a6e6be1d6bcd55c03e3a6f6dfc80cc))
+
+
+
+
+
 # [5.2.0](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v5.1.0...v5.2.0) (2023-10-16)
 
 ### Features

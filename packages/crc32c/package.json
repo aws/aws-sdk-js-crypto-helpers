@@ -1,6 +1,6 @@
 {
   "name": "@aws-crypto/crc32c",
-  "version": "5.2.0",
+  "version": "6.0.0",
   "scripts": {
     "prepublishOnly": "npm run build",
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.module.json",

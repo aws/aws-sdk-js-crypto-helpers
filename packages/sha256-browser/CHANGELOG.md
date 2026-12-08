@@ -3,6 +3,33 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v5.2.0...v6.0.0) (2026-12-08)
+
+
+### Bug Fixes
+
+* pin @aws-sdk/types & tslib to minor ([#809](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/809)) ([496bfd4](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/496bfd42bebe07027391103ee8367f9c0aa25993))
+
+
+* chore(deps)!: upgrade @smithy/util-utf8 to ^4.5.2 ([6b39416](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/6b39416fb0f60a67733a1ff98e1b65581c0cb995)), closes [#884](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/884)
+
+
+### Reverts
+
+* upgrade @smithy/util-utf8 to ^4.5.2 ([#898](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/898)) ([c31d27c](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/c31d27cac6a6e6be1d6bcd55c03e3a6f6dfc80cc))
+
+
+### BREAKING CHANGES
+
+* @smithy/util-utf8 v4 raises its Node.js engine floor to
+>=18.0.0. Because these packages take it as a (transitive) dependency,
+consumers running Node.js 16 or earlier are no longer supported and must
+upgrade their runtime. This requires a major version bump (5.x -> 6.0.0).
+
+
+
+
+
 # [5.2.0](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v5.1.0...v5.2.0) (2023-10-16)
 
 ### Features
