@@ -1,6 +1,6 @@
 {
   "name": "@aws-crypto/random-source-node",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "description": "A Node.JS implementation of the AWS SDK for JavaScript's `randomValues` interface",
   "main": "./build/main/index.js",
   "module": "./build/module/index.js",

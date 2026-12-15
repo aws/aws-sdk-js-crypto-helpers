@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.0.1](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v6.0.0...v6.0.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* let Node and Deno import the packages again ([#924](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/924)) ([1e44e50](https://github.com/aws/aws-sdk-js-crypto-helpers/commit/1e44e50488bffaeeda2013fac6964d146b01c5d7)), closes [#923](https://github.com/aws/aws-sdk-js-crypto-helpers/issues/923)
+
+
+
+
+
 # [6.0.0](https://github.com/aws/aws-sdk-js-crypto-helpers/compare/v5.2.0...v6.0.0) (2026-12-08)
 
 
