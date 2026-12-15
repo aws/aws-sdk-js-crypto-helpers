@@ -56,4 +56,7 @@ verdaccio.kill()
 // Verify that it can be imported. This also ensures that types are available correctly.
 const out = execSync(`node -e "console.log(require('${name}'))"`, {cwd: consumingPackageDir.name}).toString()
 
-console.log(`SUCCESS: Verified ${name} release: ${out}`)
+// The package's exports map can send `import` to a different file than `require`, so check it too.
+const esmOut = execSync(`node --input-type=module -e "import * as m from '${name}'; console.log(m)"`, {cwd: consumingPackageDir.name}).toString()
+
+console.log(`SUCCESS: Verified ${name} release: ${out}${esmOut}`)
