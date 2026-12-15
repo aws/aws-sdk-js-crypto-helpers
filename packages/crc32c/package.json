@@ -10,8 +10,12 @@
   "main": "./build/main/index.js",
   "module": "./build/module/index.js",
   "exports": {
-    "import": "./build/module/index.js",
-    "require": "./build/main/index.js"
+    ".": {
+      "types": "./build/main/index.d.ts",
+      "module": "./build/module/index.js",
+      "default": "./build/main/index.js"
+    },
+    "./package.json": "./package.json"
   },
   "types": "./build/main/index.d.ts",
   "repository": {
